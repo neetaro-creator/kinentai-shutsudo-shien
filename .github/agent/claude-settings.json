@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "disableBypassPermissionsMode": "disable",
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit",
+      "Write"
+    ],
+    "deny": [
+      "Bash",
+      "PowerShell",
+      "WebFetch",
+      "WebSearch",
+      "Task",
+      "Agent",
+      "NotebookEdit",
+      "Read(.git/**)",
+      "Read(**/.env*)",
+      "Edit(.github/**)",
+      "Edit(.claude/**)",
+      "Edit(.git/**)",
+      "Edit(package.json)",
+      "Edit(package-lock.json)",
+      "Edit(.gitignore)",
+      "Edit(.gitattributes)",
+      "Edit(.npmrc)",
+      "Edit(sw.js)",
+      "Edit(manifest.webmanifest)",
+      "Edit(CLAUDE.md)"
+    ],
+    "blockReadsOutsideWorkingDirectories": true,
+    "blockWritesOutsideWorkingDirectories": true
+  },
+  "enableAllProjectMcpServers": false,
+  "env": {
+    "DISABLE_TELEMETRY": "1",
+    "DISABLE_ERROR_REPORTING": "1",
+    "DISABLE_AUTOUPDATER": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  }
+}
